@@ -13,7 +13,7 @@
 - 🤔 Looking fun and exciting projects that could help improve my skills in the Web3 or AI realm.
 - 📫 How to reach me: 
 [![Linkedin Badge](https://img.shields.io/badge/-jasonkwm-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jasonkwm/)](https://www.linkedin.com/in/jasonkwm/) 
-[![Gmail Badge](https://img.shields.io/badge/-jasonkwm13@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:jasonkwm13@gmail.com)](mailto:jasonkwm13@gmail.com)
+[![Gmail Badge](https://img.shields.io/badge/-jakohweb3@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:jasonkwm13@gmail.com)](mailto:jakohweb3@gmail.com)
 <br>
 <hr>
 <br>
