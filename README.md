@@ -1,36 +1,80 @@
-<h1 align="center">Hi, I'm Jason Koh! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center">Hi, I'm Jason Koh 👋</h1>
+
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=42+Kuala+Lumpur+Student;Always%20learning%20new%20things&center=true&width=500&height=50"></a>
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&center=true&vCenter=true&width=640&lines=Backend+Engineer+%7C+Java+%C2%B7+Spring+Boot+%C2%B7+Kafka;Building+event-driven+microservices+on+AWS;Full-stack+developer+%7C+React+%C2%B7+TypeScript+%C2%B7+Node.js" alt="Typing SVG" />
+  </a>
 </p>
 
-## :ok_man: About Me
-- 🔭 Currently working as a Software Engineer & doing some freelance projects on the side.
-- 🌱 Languages used `C, Python, Javascript/Typescript, Java/Groovy, Solidity, GDscript, Shell`.
-- 🖼️ Web Frameworks & Libraries `NextJs/React, NestJs/Express, Tailwind, MaterialUi/ChakraUi, Prisma, PostgreSQL/MongoDB, D3Js, Discord`.
-- 🐍 Python exploration `Pandas/Numpy, Seaborn/Matplotlib, OpenAI APIs, Langchain, Tensorflow`.
-- 📟 Web3 adventures `Solidity, Hardhat/Remix, Web3Js/EthersJs, Viem, Thirdweb, Web3Auth/Biconomy, XMTP, Aleo`.
-- 👨‍💻 Current work `Springboot, Gradle, Jenkins, Docker/Kubernetes, AWS`.
-- 🤔 Looking fun and exciting projects that could help improve my skills in the Web3 or AI realm.
-- 📫 How to reach me: 
-[![Linkedin Badge](https://img.shields.io/badge/-jasonkwm-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/jasonkwm/)](https://www.linkedin.com/in/jasonkwm/) 
-[![Gmail Badge](https://img.shields.io/badge/-jakohweb3@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:jasonkwm13@gmail.com)](mailto:jakohweb3@gmail.com)
-<br>
-<hr>
-<br>
-<img src="https://github-readme-stats.vercel.app/api?username=jasonkwm&include_all_commits=true&count_private=true&show_icons=true&layout=compact&theme=tokyonight" alt="my Github Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=jasonkwm&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="ovi" />
+## 👨‍💻 About Me
 
-<!--
-**jasonkwm/jasonkwm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on **backend services and event-driven systems**. Work with Spring Boot Java, build microservices with Kafka, and deploy to Kubernetes on AWS. I also build full-stack features in TypeScript and React.
 
-Here are some ideas to get you started:
+- 🏢 **Currently:** Software Engineer, building Spring Boot microservices and full-stack features
+- 🧪 **Testing:** Unit tests and Cucumber component tests
+- 🔄 **Delivery:** Jenkins CI/CD, Docker, and Kubernetes
+- 🎓 **Background:** Studied at 42 Kuala Lumpur, self-taught, no university degree
+- 🌏 **Based in:** Malaysia (GMT+8), available for EU-hours overlap
 
-- 🔭 I’m currently a student at [42 Kuala Lumpur](https://42kl.edu.my/)
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+**Backend**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+
+## 🚀 Featured Work
+
+### Backend & Event-Driven Systems
+- Spring Boot microservices with Kafka producers and consumers
+- Unit tests and Cucumber component tests
+- Jenkins pipelines deploying to Kubernetes on AWS
+
+### DeFi Lending Dashboard (Client Project)
+- Frontend built on Aave's open-source interface (BSD-3-Clause)
+- Stack: React, TypeScript, Zustand
+- Status: discontinued
+
+### Discord Trading Bot (Client Project, discontinued)
+- TypeScript backend for a Discord bot with interaction-based commands
+- Express endpoints and scheduled jobs with `node-cron`
+- Solana integration with `web3.js`, SPL Token, and Metaplex Umi
+- Prisma ORM with `PostgreSQL`, plus winston logging
+- Status: discontinued
+
+## 🏆 Hackathons
+
+- **ETHGlobal Bangkok 2024:** Grand Prize (Web3Auth bounty) and 4th place (Flow Foundation bounty) for Crop Cash, a web app connecting farmers with funding. Team prize: $2,500.
+- **Bangkok Bitcoin Hackathon 2024:** 2nd place (Build on Bitcoin bounty) for WowHire BTC, built in 24 hours. Team prize: $3,000.
+- **Ethereum Kuala Lumpur 2023:** 1st place (Aleo bounty) for Zakkarat, a zero-knowledge dApp. Team prize: $3,000.
+- **Ethereum Kuala Lumpur 2024:** Grand Prize (The Graph bounty). Team prize: $800.
+- **42KL GameJam 2023:** 1st place for Lost Knight, a Godot game built in 55 hours.
+
+
+## 📫 Contact
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/jasonkwm/)
+- 🌐 [Website](https://jasonkwm.vercel.app/)
+- 📧 [jakohwork@gmail.com](mailto:jakohwork@gmail.com)
+
+## 📊 GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=jasonkwm&show_icons=true&theme=tokyonight&include_all_commits=true" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasonkwm&layout=compact&theme=tokyonight" alt="Top Languages" />
